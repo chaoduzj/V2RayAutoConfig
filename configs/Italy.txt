@@ -1,4 +1,3 @@
-hysteria2://V_PzBLuAVI339iLj3pn7Opbd@starlink-it2.251313.xyz:443?insecure=1&sni=www.cloudflare.com#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%7C%20ITA%20%232
 ss://148917bd-0b37-42b8-98f4-aa94ca73e75a@179.255.190.88:443?security=reality&encryption=none&pbk=tp7awfnKLbhIDkdYlT7Avf-SfUwt7ncX5oyWS5wQmR0&headerType=none&fp=safari&spx=%2Ff7c013fcb5d01da&type=tcp&flow=xtls-rprx-vision&sni=travel.yandex.ru&sid=065861068f65e954#REALITY|IT🇮🇹
 ss://1820765e-c193-4ae1-a96c-f2c476becb4b@95.141.37.73:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=aws.com&fp=chrome&security=reality&pbk=ckRcueERkPqqjZABwxqni_J_Nbb70Q6k5fEEUAjoImw&sid=#%F0%9F%87%AE%F0%9F%87%B9%20IT%20%7C%20%F0%9F%94%92%20VLESS%20%7C%20%40evay_vpn%20%5B22%5D
 ss://3e7f67de-648e-4871-b51a-a225214d41ee@147.45.51.160:443?security=reality&encryption=none&pbk=TRP10HqKUXEQ3O-cfsq93DycfBmbJe9KM36yvSa8Mmw&headerType=none&fp=chrome&type=tcp&sni=api.company-target.com#Italy%20Rostelecom
@@ -57,7 +56,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://aes256gcOg==@202.50.253.27:19999#IT%F0%9F%87%AE%F0%9F%87%B9+%7C+202.50.253.27-19999+%7C+131.45ms
 ss://aes256gcOg==@202.50.253.72:19999#IT%F0%9F%87%AE%F0%9F%87%B9+%7C+202.50.253.72-19999+%7C+140.95ms
 ss://d6f86ea2-e932-4ee8-aa54-e5203d42c173@217.60.57.76:8443?sni=glyphs.larchstatic.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%AE%F0%9F%87%B9%5Bwww.v2nodes.com%5D%20vless-IT-1...
-trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-it1.251313.xyz:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%7C%20ITA%20%234
 trojan://eBYW7IVJq8xjvu-e5uajfe3w@starlink-it1.251313.xyz:443?security=tls&sni=www.cloudflare.com#%F0%9F%87%AE%F0%9F%87%B9IT-129.152.17.144-0574
 vless://148917bd-0b37-42b8-98f4-aa94ca73e75a@179.255.190.88:443?security=reality&encryption=none&pbk=tp7awfnKLbhIDkdYlT7Avf-SfUwt7ncX5oyWS5wQmR0&headerType=none&fp=safari&spx=%2Ff7c013fcb5d01da&type=tcp&flow=xtls-rprx-vision&sni=travel.yandex.ru&sid=065861068f65e954#REALITY|IT🇮🇹
 vless://1820765e-c193-4ae1-a96c-f2c476becb4b@95.141.37.73:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=aws.com&fp=chrome&security=reality&pbk=ckRcueERkPqqjZABwxqni_J_Nbb70Q6k5fEEUAjoImw&sid=#%F0%9F%87%AE%F0%9F%87%B9%20IT%20%7C%20%F0%9F%94%92%20VLESS%20%7C%20%40evay_vpn%20%5B22%5D
