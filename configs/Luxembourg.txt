@@ -2,7 +2,6 @@ ss://0062f09d-9579-4722-9bd3-d5438970d54a@us7.candyfans.win:443?path=%2Fjqliws&s
 ss://7f2f9402-2d4d-485f-872a-381a6ef28d57@subgift3.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.qPh_KWjm9t90dKrWCj9WMQkZFpVdL7vGFcetJZwNAg4&flow=xtls-rprx-vision&host=subgift3.gcorecdn.com&path=%2Ft.me-SubGift&security=tls&sni=subgift3.gcorecdn.com&type=ws#LU🇱🇺
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBUmd2R1p5d0ErZ2FjZ0dWMjZCdm11MDUrd1ptUlcvaitBZFUrWjhCdDQ0PQ%3D%3D@109.61.46.43:990#Luxembourg%20G-Core
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@92.38.163.53:989#%F0%9F%87%B1%F0%9F%87%BALU-92.38.163.53-7287
-trojan://UX82473651@loving-elf.otter826.click:443?mux=1&allowInsecure=1&sni=loving-elf.otter826.click#🇱🇺LU-🚀@VPNine1
 trojan://f42d1b0d-c398-43cb-be37-d739b1477a5d@107.189.3.96:443/?type=tcp&security=tls&sni=joss.gpj4.web.id#%F0%9F%87%B1%F0%9F%87%BALU-107.189.3.96-1017
 vless://0062f09d-9579-4722-9bd3-d5438970d54a@us7.candyfans.win:443?path=%2Fjqliws&security=tls&encryption=none&host=us7.candyfans.win&type=ws&sni=us7.candyfans.win#Luxembourg%20FranTech
 vless://7f2f9402-2d4d-485f-872a-381a6ef28d57@subgift3.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.qPh_KWjm9t90dKrWCj9WMQkZFpVdL7vGFcetJZwNAg4&flow=xtls-rprx-vision&host=subgift3.gcorecdn.com&path=%2Ft.me-SubGift&security=tls&sni=subgift3.gcorecdn.com&type=ws#LU🇱🇺
