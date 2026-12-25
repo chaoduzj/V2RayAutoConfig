@@ -23,7 +23,6 @@ ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014?encryption=none&flow
 ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#REALITY|LT🇱🇹
 ss://65fe56c2-78ec-417a-a666-9f393eac8b61@104.20.1.252:80?path=%2F%3Fed&security=&encryption=none&host=everlASTinG-oFfERC4S5Mg1918.SpoRTLand.COMpaNy.&type=ws#LT🇱🇹
 ss://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%B1%F0%9F%87%B9%5Bwww.v2nodes.com%5D%20vless-LT-1...
-ss://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#🆔soskeynet%20🔒%20VL--N/A%20🇱🇹%20LT%20170ms
 ss://7d4a519b-d270-434e-a42d-d39624577a92@nodejs.org:80?path=%2F%3Fed&security=&encryption=none&host=BrIgHt-orGaNizaTioNAuhudDhESZ.spoRTlAnd.CoMpANY.&type=ws#LT🇱🇹
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@45.87.175.157:8080#%F0%9F%87%B1%F0%9F%87%B9LT-45.87.175.157-0342%5Cn
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@45.87.175.178:8080#%F0%9F%87%B1%F0%9F%87%B9LT-45.87.175.178-0271%5Cn
@@ -174,7 +173,6 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014?encryption=none&f
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#REALITY|LT🇱🇹
 vless://65fe56c2-78ec-417a-a666-9f393eac8b61@104.20.1.252:80?path=%2F%3Fed&security=&encryption=none&host=everlASTinG-oFfERC4S5Mg1918.SpoRTLand.COMpaNy.&type=ws#LT🇱🇹
 vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%B1%F0%9F%87%B9%5Bwww.v2nodes.com%5D%20vless-LT-1...
-vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#🆔soskeynet%20🔒%20VL--N/A%20🇱🇹%20LT%20170ms
 vless://7d4a519b-d270-434e-a42d-d39624577a92@nodejs.org:80?path=%2F%3Fed&security=&encryption=none&host=BrIgHt-orGaNizaTioNAuhudDhESZ.spoRTlAnd.CoMpANY.&type=ws#LT🇱🇹
 vless://ae8e0f7d-b661-41ca-b55d-d8c383adb2f8@88.119.176.24:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=lit9.helper-internet.com&fp=chrome&pbk=W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE&sid=ff776ff77be48b88&type=tcp&headerType=none#REALITY|LT🇱🇹
 vless://ba2bb9d8-9baa-45d6-9e0a-38c9cb6a6a9a@172.66.128.70:80?path=%2F%3Fed&security=&encryption=none&host=WeaK-preSSUrE3Ga6bzof92.sPorTlaNd.coMPANY.&type=ws#LT🇱🇹
