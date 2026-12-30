@@ -62,7 +62,6 @@ ss://ec3c8b97f3084feeaa1695e2c7595acdOg==@185.212.149.7:52080#FI%F0%9F%87%AB%F0%
 ss://f00984ef-f57e-41db-9182-b25f7bc3a1e2@2.27.13.15:443/?type=raw&encryption=none&flow=xtls-rprx-vision&sni=newfn.stardevs.top&fp=chrome&security=reality&pbk=dZr14WsJ6yNqfoalMrTWBsOU74mckVoQO84Ty68TtW4&sid=b03a4d1767157467#-%3EFI%2B%28%40DeamNet_Proxy%29%20%2816%29
 ss://f3fc37d0-262c-4545-bfb6-89905405ed14@193.233.23.187:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk&security=reality&sid=8c2a1950542261ee&sni=www.wikipedia.org&type=tcp#REALITY|FI🇫🇮
 ss://f45a9021-3ce4-419b-9c43-c1f1703ee168@f-input-1.kryvento.ir:443?sni=f-output-1.kryvento.ir&alpn=h2%2Chttp/1.1&fp=chrome&security=tls#%F0%9F%87%AB%F0%9F%87%AE%5Bwww.v2nodes.com%5D%20vless-FI-1...
-ss://f45a9021-3ce4-419b-9c43-c1f1703ee168@f-input-1.kryvento.ir:443?sni=f-output-1.kryvento.ir&alpn=h2%2Chttp/1.1&fp=chrome&security=tls#🇫🇮[openproxylist.com]vless-FI
 ss://f88d7990-7fe5-41d2-8c46-b498869cebea@bofallow.vurneq.ir:80?security=&encryption=mlkem768x25519plus.native.0rtt.1skpER4E6TiHtssSMl7kEZQN67Xz6yHlc1WnCwZ8OW4&host=tgju.org&headerType=http&type=tcp#FI🇫🇮
 ss://fc965ad9-bdd7-4815-ad71-b39ec5972dc1@104.17.108.189:443/?type=ws&encryption=none&host=octopusss4.com&path=%2Ftsghdws&security=tls&sni=octopusss4.com#%3E%3E%40configV2rayNG%3A%3AFI%20%283%29
 ss://fc965ad9-bdd7-4815-ad71-b39ec5972dc1@104.17.121.71:443/?type=ws&encryption=none&host=octopusss4.com&path=%2Ftsghdws&security=tls&sni=octopusss4.com#-%3EFI%2B%28%40DeamNet_Proxy%29%20%2836%29
@@ -127,7 +126,6 @@ vless://eb88de0e-3cbc-402b-b192-9c0eadb3fe1a@fi1.preghost.ir:443?security=tls&al
 vless://f00984ef-f57e-41db-9182-b25f7bc3a1e2@2.27.13.15:443/?type=raw&encryption=none&flow=xtls-rprx-vision&sni=newfn.stardevs.top&fp=chrome&security=reality&pbk=dZr14WsJ6yNqfoalMrTWBsOU74mckVoQO84Ty68TtW4&sid=b03a4d1767157467#-%3EFI%2B%28%40DeamNet_Proxy%29%20%2816%29
 vless://f3fc37d0-262c-4545-bfb6-89905405ed14@193.233.23.187:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk&security=reality&sid=8c2a1950542261ee&sni=www.wikipedia.org&type=tcp#REALITY|FI🇫🇮
 vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@f-input-1.kryvento.ir:443?sni=f-output-1.kryvento.ir&alpn=h2%2Chttp/1.1&fp=chrome&security=tls#%F0%9F%87%AB%F0%9F%87%AE%5Bwww.v2nodes.com%5D%20vless-FI-1...
-vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@f-input-1.kryvento.ir:443?sni=f-output-1.kryvento.ir&alpn=h2%2Chttp/1.1&fp=chrome&security=tls#🇫🇮[openproxylist.com]vless-FI
 vless://f88d7990-7fe5-41d2-8c46-b498869cebea@bofallow.vurneq.ir:80?security=&encryption=mlkem768x25519plus.native.0rtt.1skpER4E6TiHtssSMl7kEZQN67Xz6yHlc1WnCwZ8OW4&host=tgju.org&headerType=http&type=tcp#FI🇫🇮
 vless://fc965ad9-bdd7-4815-ad71-b39ec5972dc1@104.17.108.189:443/?type=ws&encryption=none&host=octopusss4.com&path=%2Ftsghdws&security=tls&sni=octopusss4.com#%3E%3E%40configV2rayNG%3A%3AFI%20%283%29
 vless://fc965ad9-bdd7-4815-ad71-b39ec5972dc1@104.17.121.71:443/?type=ws&encryption=none&host=octopusss4.com&path=%2Ftsghdws&security=tls&sni=octopusss4.com#-%3EFI%2B%28%40DeamNet_Proxy%29%20%2836%29
